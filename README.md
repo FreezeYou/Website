@@ -21,7 +21,7 @@ To generate the production site, run `npm run docs:build`. Output is written to
 `docs/.vuepress/dist/`.
 
 The site uses VuePress and the Vite bundler at 2.0.0-rc.33, the classic theme at
-2.0.0-rc.142, and PWA/search plugins at 2.0.0-rc.143.
+2.0.0-rc.144, and PWA/search plugins at 2.0.0-rc.144.
 The former default theme is now `@vuepress/theme-classic`; using it preserves
 the existing layout and theme options.
 VuePress 2 is published under npm's `next` tag; keep the core and
