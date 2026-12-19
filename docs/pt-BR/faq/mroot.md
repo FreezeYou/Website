@@ -29,6 +29,7 @@
 
 ## 启用以后能否卸载？
 - 可以卸载，但可能需要先到 `更多设置` → `危险区` 点击 `解除免ROOT`，然后正常卸载即可。
+- Guia detalhado → [Desabilitar NoRoot](../guide/disable-mroot.md)
 
 ## More Faq
 * [FAQ](../faq/)

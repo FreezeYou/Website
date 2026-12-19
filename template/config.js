@@ -100,6 +100,7 @@ function getGuideSidebar(guide, changelog, faq, api) {
         '../download/',
         '../guide/how-to-use.md',
         '../guide/enable-mroot.md',
+        '../guide/disable-mroot.md',
         '../guide/schedules.md'
       ]
     },

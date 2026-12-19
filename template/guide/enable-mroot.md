@@ -49,6 +49,7 @@ adb shell dpm set-profile-owner cf.playhi.freezeyou/.DeviceAdminReceiver
 
 ## {{@moreInfo}}
 * [{{@autumnBox}}](https://www.atmb.top/?from=freezeyou) {{@nowHasSupportFastEnableFreezeYouMRootMode}}
+* [{{@disableNoRoot}}](./disable-mroot.md)
 
 ## {{@needHelp}}
 - [{{@contactUs}}](../about/contactUs.md)

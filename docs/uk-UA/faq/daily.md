@@ -89,6 +89,7 @@
 - If device owner is set to `FreezeYou`, click `Release device-owner permission` first.
 - If profile owner is set to `FreezeYou`, click `Release profile-owner permission` first.
 - Then, go to `FreezeYou` `Settings` - `Danger Zone`, and click `Uninstall`.
+- Докладний посібник → [Вимкнення режиму без-ROOT](../guide/disable-mroot.md)
 
 ## More Faq
 * [FAQ](../faq/)

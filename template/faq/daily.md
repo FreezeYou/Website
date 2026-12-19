@@ -89,6 +89,7 @@
 - {{@howToUninstall_deviceOwner}}
 - {{@howToUninstall_profileOwner}}
 - {{@howToUninstall_general}}
+- {{@disableNoRoot_seeGuide}}[{{@disableNoRoot}}](../guide/disable-mroot.md)
 
 ## {{@moreFaq}}
 * [{{@faq}}](../faq/)

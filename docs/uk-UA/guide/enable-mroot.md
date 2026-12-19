@@ -49,6 +49,7 @@ adb shell dpm set-profile-owner cf.playhi.freezeyou/.DeviceAdminReceiver
 
 ## More Info
 * [AutumnBox](https://www.atmb.top/?from=freezeyou)  now has support quick enable FreezeYou NoRoot mode
+* [Вимкнення режиму без-ROOT](./disable-mroot.md)
 
 ## Need Help
 - [Contact Us](../about/contactUs.md)

@@ -49,6 +49,7 @@ adb shell dpm set-profile-owner cf.playhi.freezeyou/.DeviceAdminReceiver
 
 ## 更多訊息
 * [秋之盒](https://www.atmb.top/?from=freezeyou)  now has support quick enable FreezeYou NoRoot mode
+* [解除免ROOT](./disable-mroot.md)
 
 ## 需要幫助
 - [聯繫我們](../about/contactUs.md)
