@@ -67,11 +67,11 @@ config_js_theme_config_template = '''
           },
         ],
         sidebar: {
-          '/{{@translation_country_key}}/guide/': getGuideSidebar('{{@guidePage}}', '{{@changelog}}', '{{@faqPage}}', '{{@API}}'),
-          '/{{@translation_country_key}}/download/': getGuideSidebar('{{@guidePage}}', '{{@changelog}}', '{{@faqPage}}', '{{@API}}'),
-          '/{{@translation_country_key}}/changelog/': getGuideSidebar('{{@guidePage}}', '{{@changelog}}', '{{@faqPage}}', '{{@API}}'),
-          '/{{@translation_country_key}}/api/': getGuideSidebar('{{@guidePage}}', '{{@changelog}}', '{{@faqPage}}', '{{@API}}'),
-          '/{{@translation_country_key}}/faq/': getGuideSidebar('{{@guidePage}}', '{{@changelog}}', '{{@faqPage}}', '{{@API}}')
+          '/{{@translation_country_key}}/guide/': getGuideSidebar('{{@translation_country_key}}', '{{@guidePage}}', '{{@changelog}}', '{{@faqPage}}', '{{@API}}'),
+          '/{{@translation_country_key}}/download/': getGuideSidebar('{{@translation_country_key}}', '{{@guidePage}}', '{{@changelog}}', '{{@faqPage}}', '{{@API}}'),
+          '/{{@translation_country_key}}/changelog/': getGuideSidebar('{{@translation_country_key}}', '{{@guidePage}}', '{{@changelog}}', '{{@faqPage}}', '{{@API}}'),
+          '/{{@translation_country_key}}/api/': getGuideSidebar('{{@translation_country_key}}', '{{@guidePage}}', '{{@changelog}}', '{{@faqPage}}', '{{@API}}'),
+          '/{{@translation_country_key}}/faq/': getGuideSidebar('{{@translation_country_key}}', '{{@guidePage}}', '{{@changelog}}', '{{@faqPage}}', '{{@API}}')
         },
         backToHome: '{{@backToHome}}',
         notFound: [

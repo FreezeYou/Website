@@ -195,11 +195,11 @@ export default defineUserConfig({
           },
         ],
         sidebar: {
-          '/en-US/guide/': getGuideSidebar('Guide', 'Changelog', 'FAQ', 'API'),
-          '/en-US/download/': getGuideSidebar('Guide', 'Changelog', 'FAQ', 'API'),
-          '/en-US/changelog/': getGuideSidebar('Guide', 'Changelog', 'FAQ', 'API'),
-          '/en-US/api/': getGuideSidebar('Guide', 'Changelog', 'FAQ', 'API'),
-          '/en-US/faq/': getGuideSidebar('Guide', 'Changelog', 'FAQ', 'API')
+          '/en-US/guide/': getGuideSidebar('en-US', 'Guide', 'Changelog', 'FAQ', 'API'),
+          '/en-US/download/': getGuideSidebar('en-US', 'Guide', 'Changelog', 'FAQ', 'API'),
+          '/en-US/changelog/': getGuideSidebar('en-US', 'Guide', 'Changelog', 'FAQ', 'API'),
+          '/en-US/api/': getGuideSidebar('en-US', 'Guide', 'Changelog', 'FAQ', 'API'),
+          '/en-US/faq/': getGuideSidebar('en-US', 'Guide', 'Changelog', 'FAQ', 'API')
         },
         backToHome: 'Take me home.',
         notFound: [
@@ -248,11 +248,11 @@ export default defineUserConfig({
           },
         ],
         sidebar: {
-          '/it-IT/guide/': getGuideSidebar('Guide', 'Changelog', 'FAQ', 'API'),
-          '/it-IT/download/': getGuideSidebar('Guide', 'Changelog', 'FAQ', 'API'),
-          '/it-IT/changelog/': getGuideSidebar('Guide', 'Changelog', 'FAQ', 'API'),
-          '/it-IT/api/': getGuideSidebar('Guide', 'Changelog', 'FAQ', 'API'),
-          '/it-IT/faq/': getGuideSidebar('Guide', 'Changelog', 'FAQ', 'API')
+          '/it-IT/guide/': getGuideSidebar('it-IT', 'Guide', 'Changelog', 'FAQ', 'API'),
+          '/it-IT/download/': getGuideSidebar('it-IT', 'Guide', 'Changelog', 'FAQ', 'API'),
+          '/it-IT/changelog/': getGuideSidebar('it-IT', 'Guide', 'Changelog', 'FAQ', 'API'),
+          '/it-IT/api/': getGuideSidebar('it-IT', 'Guide', 'Changelog', 'FAQ', 'API'),
+          '/it-IT/faq/': getGuideSidebar('it-IT', 'Guide', 'Changelog', 'FAQ', 'API')
         },
         backToHome: 'Back to home.',
         notFound: [
@@ -301,11 +301,11 @@ export default defineUserConfig({
           },
         ],
         sidebar: {
-          '/ru-RU/guide/': getGuideSidebar('Руководство', 'Список изменений', 'ЧАВО', 'API'),
-          '/ru-RU/download/': getGuideSidebar('Руководство', 'Список изменений', 'ЧАВО', 'API'),
-          '/ru-RU/changelog/': getGuideSidebar('Руководство', 'Список изменений', 'ЧАВО', 'API'),
-          '/ru-RU/api/': getGuideSidebar('Руководство', 'Список изменений', 'ЧАВО', 'API'),
-          '/ru-RU/faq/': getGuideSidebar('Руководство', 'Список изменений', 'ЧАВО', 'API')
+          '/ru-RU/guide/': getGuideSidebar('ru-RU', 'Руководство', 'Список изменений', 'ЧАВО', 'API'),
+          '/ru-RU/download/': getGuideSidebar('ru-RU', 'Руководство', 'Список изменений', 'ЧАВО', 'API'),
+          '/ru-RU/changelog/': getGuideSidebar('ru-RU', 'Руководство', 'Список изменений', 'ЧАВО', 'API'),
+          '/ru-RU/api/': getGuideSidebar('ru-RU', 'Руководство', 'Список изменений', 'ЧАВО', 'API'),
+          '/ru-RU/faq/': getGuideSidebar('ru-RU', 'Руководство', 'Список изменений', 'ЧАВО', 'API')
         },
         backToHome: 'Вернуться на главную.',
         notFound: [
@@ -354,11 +354,11 @@ export default defineUserConfig({
           },
         ],
         sidebar: {
-          '/ru-UA/guide/': getGuideSidebar('Руководство', 'Список изменений', 'ЧАВО', 'API'),
-          '/ru-UA/download/': getGuideSidebar('Руководство', 'Список изменений', 'ЧАВО', 'API'),
-          '/ru-UA/changelog/': getGuideSidebar('Руководство', 'Список изменений', 'ЧАВО', 'API'),
-          '/ru-UA/api/': getGuideSidebar('Руководство', 'Список изменений', 'ЧАВО', 'API'),
-          '/ru-UA/faq/': getGuideSidebar('Руководство', 'Список изменений', 'ЧАВО', 'API')
+          '/ru-UA/guide/': getGuideSidebar('ru-UA', 'Руководство', 'Список изменений', 'ЧАВО', 'API'),
+          '/ru-UA/download/': getGuideSidebar('ru-UA', 'Руководство', 'Список изменений', 'ЧАВО', 'API'),
+          '/ru-UA/changelog/': getGuideSidebar('ru-UA', 'Руководство', 'Список изменений', 'ЧАВО', 'API'),
+          '/ru-UA/api/': getGuideSidebar('ru-UA', 'Руководство', 'Список изменений', 'ЧАВО', 'API'),
+          '/ru-UA/faq/': getGuideSidebar('ru-UA', 'Руководство', 'Список изменений', 'ЧАВО', 'API')
         },
         backToHome: 'Вернуться на главную.',
         notFound: [
@@ -407,11 +407,11 @@ export default defineUserConfig({
           },
         ],
         sidebar: {
-          '/zh-CN/guide/': getGuideSidebar('开始', '更新日志', 'FAQ', 'API'),
-          '/zh-CN/download/': getGuideSidebar('开始', '更新日志', 'FAQ', 'API'),
-          '/zh-CN/changelog/': getGuideSidebar('开始', '更新日志', 'FAQ', 'API'),
-          '/zh-CN/api/': getGuideSidebar('开始', '更新日志', 'FAQ', 'API'),
-          '/zh-CN/faq/': getGuideSidebar('开始', '更新日志', 'FAQ', 'API')
+          '/zh-CN/guide/': getGuideSidebar('zh-CN', '开始', '更新日志', 'FAQ', 'API'),
+          '/zh-CN/download/': getGuideSidebar('zh-CN', '开始', '更新日志', 'FAQ', 'API'),
+          '/zh-CN/changelog/': getGuideSidebar('zh-CN', '开始', '更新日志', 'FAQ', 'API'),
+          '/zh-CN/api/': getGuideSidebar('zh-CN', '开始', '更新日志', 'FAQ', 'API'),
+          '/zh-CN/faq/': getGuideSidebar('zh-CN', '开始', '更新日志', 'FAQ', 'API')
         },
         backToHome: '返回首页',
         notFound: [
@@ -460,11 +460,11 @@ export default defineUserConfig({
           },
         ],
         sidebar: {
-          '/zh-TW/guide/': getGuideSidebar('指南', '變更記錄', 'FAQ', 'API'),
-          '/zh-TW/download/': getGuideSidebar('指南', '變更記錄', 'FAQ', 'API'),
-          '/zh-TW/changelog/': getGuideSidebar('指南', '變更記錄', 'FAQ', 'API'),
-          '/zh-TW/api/': getGuideSidebar('指南', '變更記錄', 'FAQ', 'API'),
-          '/zh-TW/faq/': getGuideSidebar('指南', '變更記錄', 'FAQ', 'API')
+          '/zh-TW/guide/': getGuideSidebar('zh-TW', '指南', '變更記錄', 'FAQ', 'API'),
+          '/zh-TW/download/': getGuideSidebar('zh-TW', '指南', '變更記錄', 'FAQ', 'API'),
+          '/zh-TW/changelog/': getGuideSidebar('zh-TW', '指南', '變更記錄', 'FAQ', 'API'),
+          '/zh-TW/api/': getGuideSidebar('zh-TW', '指南', '變更記錄', 'FAQ', 'API'),
+          '/zh-TW/faq/': getGuideSidebar('zh-TW', '指南', '變更記錄', 'FAQ', 'API')
         },
         backToHome: '回到首頁',
         notFound: [
@@ -497,46 +497,46 @@ export default defineUserConfig({
 })
 
 // Keep
-function getGuideSidebar(guide, changelog, faq, api) {
+function getGuideSidebar(locale, guide, changelog, faq, api) {
   return [
     {
       text: guide,
       collapsible: true,
       children: [
-        '../guide/',
-        '../guide/warning.md',
-        '../download/',
-        '../guide/how-to-use.md',
-        '../guide/enable-mroot.md',
-        '../guide/disable-mroot.md',
-        '../guide/schedules.md'
+        `/${locale}/guide/`,
+        `/${locale}/guide/warning.md`,
+        `/${locale}/download/`,
+        `/${locale}/guide/how-to-use.md`,
+        `/${locale}/guide/enable-mroot.md`,
+        `/${locale}/guide/disable-mroot.md`,
+        `/${locale}/guide/schedules.md`
       ]
     },
     {
       text: faq,
       collapsible: true,
       children: [
-        '../faq/',
-        '../faq/mroot.md',
-        '../faq/daily.md',
-        '../faq/schedules.md'
+        `/${locale}/faq/`,
+        `/${locale}/faq/mroot.md`,
+        `/${locale}/faq/daily.md`,
+        `/${locale}/faq/schedules.md`
       ]
     },
     {
       text: api,
       collapsible: true,
       children: [
-        '../api/',
-        '../api/uri.md',
-        '../api/provider.md',
-        '../api/start-activity.md'
+        `/${locale}/api/`,
+        `/${locale}/api/uri.md`,
+        `/${locale}/api/provider.md`,
+        `/${locale}/api/start-activity.md`
       ]
     },
     {
       text: changelog,
       collapsible: true,
       children: [
-        '../changelog/'
+        `/${locale}/changelog/`
       ]
     }
   ]

@@ -89,46 +89,46 @@ export default defineUserConfig({
 })
 
 // Keep
-function getGuideSidebar(guide, changelog, faq, api) {
+function getGuideSidebar(locale, guide, changelog, faq, api) {
   return [
     {
       text: guide,
       collapsible: true,
       children: [
-        '../guide/',
-        '../guide/warning.md',
-        '../download/',
-        '../guide/how-to-use.md',
-        '../guide/enable-mroot.md',
-        '../guide/disable-mroot.md',
-        '../guide/schedules.md'
+        `/${locale}/guide/`,
+        `/${locale}/guide/warning.md`,
+        `/${locale}/download/`,
+        `/${locale}/guide/how-to-use.md`,
+        `/${locale}/guide/enable-mroot.md`,
+        `/${locale}/guide/disable-mroot.md`,
+        `/${locale}/guide/schedules.md`
       ]
     },
     {
       text: faq,
       collapsible: true,
       children: [
-        '../faq/',
-        '../faq/mroot.md',
-        '../faq/daily.md',
-        '../faq/schedules.md'
+        `/${locale}/faq/`,
+        `/${locale}/faq/mroot.md`,
+        `/${locale}/faq/daily.md`,
+        `/${locale}/faq/schedules.md`
       ]
     },
     {
       text: api,
       collapsible: true,
       children: [
-        '../api/',
-        '../api/uri.md',
-        '../api/provider.md',
-        '../api/start-activity.md'
+        `/${locale}/api/`,
+        `/${locale}/api/uri.md`,
+        `/${locale}/api/provider.md`,
+        `/${locale}/api/start-activity.md`
       ]
     },
     {
       text: changelog,
       collapsible: true,
       children: [
-        '../changelog/'
+        `/${locale}/changelog/`
       ]
     }
   ]
