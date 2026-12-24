@@ -19,7 +19,7 @@ Se prevedi di disinstallare o reinstallare `FreezeYou` in seguito e desideri con
 3. Tocca `Release profile owner permission` (Android 7.0+).
 4. Tocca `Yes` nella finestra di conferma e attendi il messaggio `Success`.
 
-* Se `FreezeYou` è stato attivato come Profile Owner all'interno di un profilo di lavoro separato (profilo gestito), puoi anche rimuovere direttamente quel profilo di lavoro dalle impostazioni di sistema di Android.
+* Se `FreezeYou` è stato attivato come Profile Owner all'interno di un profilo di lavoro separato (profilo gestito), puoi anche rimuovere direttamente quel profilo di lavoro dalle impostazioni di sistema di Android. **Attenzione:** La rimozione del profilo di lavoro elimina tutte le app e i dati locali al suo interno. Se il dispositivo è gestito da un’organizzazione, contatta prima l’amministratore. Prima di rimuoverlo, assicurati che tutti i dati che puoi conservare, incluso il backup di FreezeYou, siano accessibili al di fuori del profilo.
 
 ## Dopo aver revocato l'autorizzazione
 * Se desideri solo disattivare la modalità NoRoot e continuare a usare `FreezeYou` (ad esempio per passare alla modalità Shizuku o Root), hai già finito.
@@ -38,7 +38,7 @@ adb shell am start -n cf.playhi.freezeyou/.ui.SettingsActivity
 ### La revoca dell'autorizzazione non riesce
 * Aggiorna prima `FreezeYou` all'ultima versione e riprova → [Download](../download/)
 * Nota: il comando `adb shell dpm remove-active-admin` non funziona sulle normali build di rilascio di `FreezeYou`, perché Android lo consente solo per le app di debug con flag `testOnly`. Revoca sempre l'autorizzazione Device Owner o Profile Owner dall'interno di `FreezeYou` (`Settings` → `Danger Zone`).
-* Se `FreezeYou` non può comunque essere aperto o aggiornato su un dispositivo senza root, il ripristino ai dati di fabbrica è l'ultima risorsa per rimuovere un Device Owner attivo.
+* Se `FreezeYou` non può comunque essere aperto o aggiornato su un dispositivo senza root, il ripristino ai dati di fabbrica è l'ultima risorsa per rimuovere un Device Owner attivo. **Attenzione:** Il ripristino ai dati di fabbrica cancella i dati locali dell’intero dispositivo, inclusi i dati personali e di lavoro. Esegui il backup dei dati necessari e verifica di poterli ripristinare prima di procedere.
 
 ### Applicazioni non scongelate prima della revoca
 * Se alcune applicazioni sono ancora nascoste dopo aver revocato la modalità NoRoot, riattiva la modalità NoRoot e scongelale in `FreezeYou` → [Enable NoRoot](./enable-mroot.md)

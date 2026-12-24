@@ -19,7 +19,7 @@ Se você planeja desinstalar ou reinstalar o `FreezeYou` depois e quer manter su
 3. Toque em `Release profile owner permission` (Android 7.0+).
 4. Toque em `Yes` na caixa de confirmação e aguarde o aviso `Success`.
 
-* Se o `FreezeYou` foi ativado como Profile Owner dentro de um Perfil de trabalho separado (perfil gerenciado), você também pode remover esse Perfil de trabalho diretamente nas configurações do sistema Android.
+* Se o `FreezeYou` foi ativado como Profile Owner dentro de um Perfil de trabalho separado (perfil gerenciado), você também pode remover esse Perfil de trabalho diretamente nas configurações do sistema Android. **Atenção:** Remover o Perfil de trabalho exclui todos os aplicativos e dados locais desse perfil. Se o dispositivo for gerenciado por uma organização, entre em contato com o administrador primeiro. Antes da remoção, verifique se os dados que você tem permissão para manter, incluindo o backup do FreezeYou, estão acessíveis fora do perfil.
 
 ## Após revogar a permissão
 * Se você só quer desabilitar o modo NoRoot e continuar usando o `FreezeYou` (por exemplo, para mudar para o modo Shizuku ou Root), está tudo pronto.
@@ -38,7 +38,7 @@ adb shell am start -n cf.playhi.freezeyou/.ui.SettingsActivity
 ### Falha ao revogar a permissão
 * Atualize o `FreezeYou` para a versão mais recente primeiro e tente novamente → [Transferência](../download/)
 * Nota: executar `adb shell dpm remove-active-admin` não funciona em compilações de lançamento normais do `FreezeYou`, pois o Android permite esse comando apenas para apps de depuração marcados como `testOnly`. Sempre revogue a permissão de Device Owner ou Profile Owner dentro do `FreezeYou` (`Settings` → `Danger Zone`).
-* Se o `FreezeYou` ainda não puder ser aberto ou atualizado em um dispositivo sem root, restaurar as configurações de fábrica é o último recurso para remover um Device Owner ativo.
+* Se o `FreezeYou` ainda não puder ser aberto ou atualizado em um dispositivo sem root, restaurar as configurações de fábrica é o último recurso para remover um Device Owner ativo. **Atenção:** A restauração das configurações de fábrica apaga os dados locais de todo o dispositivo, incluindo dados pessoais e de trabalho. Faça backup dos dados necessários e verifique se é possível restaurá-los antes de prosseguir.
 
 ### Esqueceu de descongelar aplicativos antes de revogar
 * Se alguns aplicativos continuarem ocultos após revogar o modo NoRoot, reative o modo NoRoot e descongele-os no `FreezeYou` → [Habilitar NoRoot](./enable-mroot.md)

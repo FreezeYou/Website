@@ -11,7 +11,7 @@
   "disableNoRoot_step_confirmDialog": "Onay penceresinde `Evet` seçeneğine dokunun ve `Başarı` bildirimini bekleyin.",
   "revokeProfileOwnerPermission": "Profil Sahibi (Profile Owner) İznini İptal Etme",
   "disableNoRoot_profileOwner_step_tapRelease": "`Profil sahibi iznini serbest bırak` seçeneğine dokunun (Android 7.0+).",
-  "disableNoRoot_profileOwner_workProfileNote": "`FreezeYou`, ayrı bir İş Profili (yönetilen profil) içinde Profil Sahibi olarak etkinleştirildiyse, söz konusu İş Profilini doğrudan Android sistem ayarlarından da kaldırabilirsiniz.",
+  "disableNoRoot_profileOwner_workProfileNote": "`FreezeYou`, ayrı bir İş Profili (yönetilen profil) içinde Profil Sahibi olarak etkinleştirildiyse, söz konusu İş Profilini doğrudan Android sistem ayarlarından da kaldırabilirsiniz. **Uyarı:** İş Profilini kaldırmak, bu profildeki tüm uygulamaları ve yerel verileri siler. Cihazınız bir kuruluş tarafından yönetiliyorsa önce yöneticinizle iletişime geçin. Profili kaldırmadan önce, FreezeYou yedeği dahil saklamanıza izin verilen verilere profil dışından erişebildiğinizi doğrulayın.",
   "afterRevokingNoRoot": "İzni İptal Ettikten Sonra",
   "disableNoRoot_keepAppNote": "Yalnızca NoRoot modunu devre dışı bırakıp `FreezeYou` kullanmaya devam etmek istiyorsanız (örneğin Shizuku veya Root moduna geçmek için), işlem tamamdır.",
   "disableNoRoot_uninstallAppStep": "`FreezeYou` uygulamasını kaldırmak da istiyorsanız `Ayarlar` → `Tehlikeli Bölge` içindeki `Kaldır` seçeneğine dokunun veya uygulamayı başlatıcıdan ya da Android sistem `Ayarlar` → `Uygulamalar` bölümünden normal şekilde kaldırın.",
@@ -23,7 +23,7 @@
   "disableNoRoot_revokeFailed_title": "İzin iptal edilemiyor",
   "disableNoRoot_revokeFailed_update": "Önce `FreezeYou` uygulamasını en son sürüme güncelleyin ve tekrar deneyin → ",
   "disableNoRoot_revokeFailed_adbNote": "Not: `adb shell dpm remove-active-admin` komutu `FreezeYou` uygulamasının normal kararlı sürümlerinde çalışmaz; çünkü Android bu komuta yalnızca `testOnly` hata ayıklama uygulamaları için izin verir. Cihaz Sahibi veya Profil Sahibi iznini her zaman `FreezeYou` içinden (`Ayarlar` → `Tehlikeli Bölge`) iptal edin.",
-  "disableNoRoot_revokeFailed_lastResort": "Root erişimi olmayan bir cihazda `FreezeYou` güncellendikten sonra bile açılamıyorsa, etkin bir Cihaz Sahibini temizlemenin son çaresi fabrika ayarlarına sıfırlamadır.",
+  "disableNoRoot_revokeFailed_lastResort": "Root erişimi olmayan bir cihazda `FreezeYou` güncellendikten sonra bile açılamıyorsa, etkin bir Cihaz Sahibini temizlemenin son çaresi fabrika ayarlarına sıfırlamadır. **Uyarı:** Fabrika ayarlarına sıfırlama, kişisel ve iş verileri dahil tüm cihazdaki yerel verileri siler. Sıfırlamadan önce gerekli verileri yedekleyin ve geri yükleyebildiğinizi doğrulayın.",
   "disableNoRoot_forgotUnfreeze_title": "İzni iptal etmeden önce uygulamaların dondurmasını kaldırmayı unuttunuz",
   "disableNoRoot_forgotUnfreeze_text": "NoRoot modunu iptal ettikten sonra bazı uygulamalar hâlâ gizliyse, NoRoot modunu yeniden etkinleştirin ve `FreezeYou` içinde dondurmalarını kaldırın → ",
   "disableNoRoot_seeGuide": "Ayrıntılı kılavuz → "

@@ -19,7 +19,7 @@ If you plan to uninstall or reinstall `FreezeYou` afterward and want to keep you
 3. Tap `Release profile owner permission` (Android 7.0+).
 4. Tap `Yes` in the confirmation dialog and wait for the `Success` toast.
 
-* If `FreezeYou` was activated as Profile Owner inside a separate Work Profile (managed profile), you can also remove that Work Profile directly in Android system settings.
+* If `FreezeYou` was activated as Profile Owner inside a separate Work Profile (managed profile), you can also remove that Work Profile directly in Android system settings. **Warning:** Removing the Work Profile deletes all apps and local data in that profile. If your device is managed by an organization, contact your administrator first. Before removing the profile, make sure any data you are allowed to retain, including your FreezeYou backup, can be accessed outside it.
 
 ## After Revoking Permission
 * If you only want to disable NoRoot mode and keep using `FreezeYou` (for example, to switch to Shizuku or Root mode), you are all set.
@@ -38,7 +38,7 @@ adb shell am start -n cf.playhi.freezeyou/.ui.SettingsActivity
 ### Revoking permission fails
 * Update `FreezeYou` to the latest version first and try again → [Download](../download/)
 * Note: Running `adb shell dpm remove-active-admin` does not work on normal release builds of `FreezeYou`, because Android only allows that command for `testOnly` debug apps. Always revoke Device Owner or Profile Owner permission from inside `FreezeYou` (`Settings` → `Danger Zone`).
-* If `FreezeYou` still cannot be opened or updated on a non-rooted device, performing a factory reset is the last resort to clear an active Device Owner.
+* If `FreezeYou` still cannot be opened or updated on a non-rooted device, performing a factory reset is the last resort to clear an active Device Owner. **Warning:** A factory reset erases local data across the entire device, including personal and work data. Back up the data you need and verify that you can restore it before resetting.
 
 ### Forgot to unfreeze applications before revoking
 * If some applications are still hidden after revoking NoRoot mode, re-enable NoRoot mode and unfreeze them in `FreezeYou` → [Enable NoRoot](./enable-mroot.md)

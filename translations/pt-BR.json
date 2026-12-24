@@ -42,7 +42,7 @@
   "disableNoRoot_step_confirmDialog": "Toque em `Yes` na caixa de confirmação e aguarde o aviso `Success`.",
   "revokeProfileOwnerPermission": "Revogar permissão de Profile Owner",
   "disableNoRoot_profileOwner_step_tapRelease": "Toque em `Release profile owner permission` (Android 7.0+).",
-  "disableNoRoot_profileOwner_workProfileNote": "Se o `FreezeYou` foi ativado como Profile Owner dentro de um Perfil de trabalho separado (perfil gerenciado), você também pode remover esse Perfil de trabalho diretamente nas configurações do sistema Android.",
+  "disableNoRoot_profileOwner_workProfileNote": "Se o `FreezeYou` foi ativado como Profile Owner dentro de um Perfil de trabalho separado (perfil gerenciado), você também pode remover esse Perfil de trabalho diretamente nas configurações do sistema Android. **Atenção:** Remover o Perfil de trabalho exclui todos os aplicativos e dados locais desse perfil. Se o dispositivo for gerenciado por uma organização, entre em contato com o administrador primeiro. Antes da remoção, verifique se os dados que você tem permissão para manter, incluindo o backup do FreezeYou, estão acessíveis fora do perfil.",
   "afterRevokingNoRoot": "Após revogar a permissão",
   "disableNoRoot_keepAppNote": "Se você só quer desabilitar o modo NoRoot e continuar usando o `FreezeYou` (por exemplo, para mudar para o modo Shizuku ou Root), está tudo pronto.",
   "disableNoRoot_uninstallAppStep": "Se também quiser desinstalar o `FreezeYou`, toque em `Uninstall` em `Settings` → `Danger Zone`, ou desinstale normalmente pelo launcher ou em `Configurações` do Android → `Apps`.",
@@ -54,7 +54,7 @@
   "disableNoRoot_revokeFailed_title": "Falha ao revogar a permissão",
   "disableNoRoot_revokeFailed_update": "Atualize o `FreezeYou` para a versão mais recente primeiro e tente novamente → ",
   "disableNoRoot_revokeFailed_adbNote": "Nota: executar `adb shell dpm remove-active-admin` não funciona em compilações de lançamento normais do `FreezeYou`, pois o Android permite esse comando apenas para apps de depuração marcados como `testOnly`. Sempre revogue a permissão de Device Owner ou Profile Owner dentro do `FreezeYou` (`Settings` → `Danger Zone`).",
-  "disableNoRoot_revokeFailed_lastResort": "Se o `FreezeYou` ainda não puder ser aberto ou atualizado em um dispositivo sem root, restaurar as configurações de fábrica é o último recurso para remover um Device Owner ativo.",
+  "disableNoRoot_revokeFailed_lastResort": "Se o `FreezeYou` ainda não puder ser aberto ou atualizado em um dispositivo sem root, restaurar as configurações de fábrica é o último recurso para remover um Device Owner ativo. **Atenção:** A restauração das configurações de fábrica apaga os dados locais de todo o dispositivo, incluindo dados pessoais e de trabalho. Faça backup dos dados necessários e verifique se é possível restaurá-los antes de prosseguir.",
   "disableNoRoot_forgotUnfreeze_title": "Esqueceu de descongelar aplicativos antes de revogar",
   "disableNoRoot_forgotUnfreeze_text": "Se alguns aplicativos continuarem ocultos após revogar o modo NoRoot, reative o modo NoRoot e descongele-os no `FreezeYou` → ",
   "disableNoRoot_seeGuide": "Guia detalhado → "

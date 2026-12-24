@@ -19,7 +19,7 @@ Daha sonra `FreezeYou` uygulamasını kaldırıp yeniden yüklemeyi planlıyor v
 3. `Profil sahibi iznini serbest bırak` seçeneğine dokunun (Android 7.0+).
 4. Onay penceresinde `Evet` seçeneğine dokunun ve `Başarı` bildirimini bekleyin.
 
-* `FreezeYou`, ayrı bir İş Profili (yönetilen profil) içinde Profil Sahibi olarak etkinleştirildiyse, söz konusu İş Profilini doğrudan Android sistem ayarlarından da kaldırabilirsiniz.
+* `FreezeYou`, ayrı bir İş Profili (yönetilen profil) içinde Profil Sahibi olarak etkinleştirildiyse, söz konusu İş Profilini doğrudan Android sistem ayarlarından da kaldırabilirsiniz. **Uyarı:** İş Profilini kaldırmak, bu profildeki tüm uygulamaları ve yerel verileri siler. Cihazınız bir kuruluş tarafından yönetiliyorsa önce yöneticinizle iletişime geçin. Profili kaldırmadan önce, FreezeYou yedeği dahil saklamanıza izin verilen verilere profil dışından erişebildiğinizi doğrulayın.
 
 ## İzni İptal Ettikten Sonra
 * Yalnızca NoRoot modunu devre dışı bırakıp `FreezeYou` kullanmaya devam etmek istiyorsanız (örneğin Shizuku veya Root moduna geçmek için), işlem tamamdır.
@@ -38,7 +38,7 @@ adb shell am start -n cf.playhi.freezeyou/.ui.SettingsActivity
 ### İzin iptal edilemiyor
 * Önce `FreezeYou` uygulamasını en son sürüme güncelleyin ve tekrar deneyin → [Download](../download/)
 * Not: `adb shell dpm remove-active-admin` komutu `FreezeYou` uygulamasının normal kararlı sürümlerinde çalışmaz; çünkü Android bu komuta yalnızca `testOnly` hata ayıklama uygulamaları için izin verir. Cihaz Sahibi veya Profil Sahibi iznini her zaman `FreezeYou` içinden (`Ayarlar` → `Tehlikeli Bölge`) iptal edin.
-* Root erişimi olmayan bir cihazda `FreezeYou` güncellendikten sonra bile açılamıyorsa, etkin bir Cihaz Sahibini temizlemenin son çaresi fabrika ayarlarına sıfırlamadır.
+* Root erişimi olmayan bir cihazda `FreezeYou` güncellendikten sonra bile açılamıyorsa, etkin bir Cihaz Sahibini temizlemenin son çaresi fabrika ayarlarına sıfırlamadır. **Uyarı:** Fabrika ayarlarına sıfırlama, kişisel ve iş verileri dahil tüm cihazdaki yerel verileri siler. Sıfırlamadan önce gerekli verileri yedekleyin ve geri yükleyebildiğinizi doğrulayın.
 
 ### İzni iptal etmeden önce uygulamaların dondurmasını kaldırmayı unuttunuz
 * NoRoot modunu iptal ettikten sonra bazı uygulamalar hâlâ gizliyse, NoRoot modunu yeniden etkinleştirin ve `FreezeYou` içinde dondurmalarını kaldırın → [Enable NoRoot](./enable-mroot.md)

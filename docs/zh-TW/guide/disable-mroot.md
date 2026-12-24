@@ -19,7 +19,7 @@
 3. 點擊 `Release profile owner permission`（釋放設定檔擁有者權限，需 Android 7.0 及以上）。
 4. 在確認對話框中點擊 `是`，等待出現 `成功` 提示即可。
 
-* 如果 `FreezeYou` 是在獨立的工作設定檔（受管理設定檔）中啟用的設定檔擁有者模式，也可以直接在 Android 系統設定中移除該工作設定檔。
+* 如果 `FreezeYou` 是在獨立的工作設定檔（受管理設定檔）中啟用的設定檔擁有者模式，也可以直接在 Android 系統設定中移除該工作設定檔。 **注意：** 移除工作設定檔會刪除其中的所有應用程式及本機資料。如果裝置由機構管理，請先聯絡管理員。移除前，請確認獲准保留的資料（包括 FreezeYou 的備份）在工作設定檔之外仍可存取。
 
 ## 解除權限後
 * 如果只想停用免ROOT模式並繼續保留 `FreezeYou`（例如改用 Shizuku 或 ROOT 模式），至此即已完成。
@@ -38,7 +38,7 @@ adb shell am start -n cf.playhi.freezeyou/.ui.SettingsActivity
 ### 解除權限失敗
 * 請先將 `FreezeYou` 更新至最新版本後再重試 → [下載](../download/)
 * 注意：`adb shell dpm remove-active-admin` 無法用於正式版 `FreezeYou`，因為 Android 僅允許對 `testOnly` 除錯應用程式執行該指令。請一律在 `FreezeYou` 內部（`更多設置` → `危險區`）解除權限。
-* 如果在未 ROOT 的裝置上，即使覆蓋安裝或更新後仍無法開啟 `FreezeYou`，恢復原廠設定是清除裝置擁有者權限的最後手段。
+* 如果在未 ROOT 的裝置上，即使覆蓋安裝或更新後仍無法開啟 `FreezeYou`，恢復原廠設定是清除裝置擁有者權限的最後手段。 **注意：** 恢復原廠設定會清除整部裝置上的本機資料，包括個人及工作資料。請先備份需要保留的資料，並確認可以還原。
 
 ### 解除前忘記解凍已凍結的應用程式
 * 如果解除免ROOT後仍有應用程式處於隱藏狀態，請重新啟用免ROOT模式，並在 `FreezeYou` 中將它們解凍 → [Enable NoRoot](./enable-mroot.md)

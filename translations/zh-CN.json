@@ -272,7 +272,7 @@
   "disableNoRoot_step_confirmDialog": "在确认弹窗中点击 `是`，等待出现 `成功` 提示即可。",
   "revokeProfileOwnerPermission": "释放配置文件所有者（Profile Owner）权限",
   "disableNoRoot_profileOwner_step_tapRelease": "点击 `释放配置文件所有者（Profile-Owner）权限`（需 Android 7.0 及以上）。",
-  "disableNoRoot_profileOwner_workProfileNote": "如果 `自冻 FreezeYou` 是在独立的工作资料（托管配置文件）中启用的配置文件所有者模式，也可以直接在系统设置中移除该工作资料。",
+  "disableNoRoot_profileOwner_workProfileNote": "如果 `自冻 FreezeYou` 是在独立的工作资料（托管配置文件）中启用的配置文件所有者模式，也可以直接在系统设置中移除该工作资料。 **注意：** 移除工作资料会删除其中的所有应用及本地数据。如果设备由组织管理，请先联系管理员。移除前，请确认获准保留的数据（包括自冻的备份）在工作资料之外仍可访问。",
   "afterRevokingNoRoot": "解除权限后",
   "disableNoRoot_keepAppNote": "如果只想停用免ROOT模式并继续保留 `自冻 FreezeYou`（例如改用 Shizuku 或 ROOT 模式），至此即已完成。",
   "disableNoRoot_uninstallAppStep": "如果同时需要卸载 `自冻 FreezeYou`，可在 `更多设置` → `危险区` 中点击 `卸载`，或像普通应用一样从桌面或系统 `设置` → `应用` 中卸载。",
@@ -284,7 +284,7 @@
   "disableNoRoot_revokeFailed_title": "解除权限失败",
   "disableNoRoot_revokeFailed_update": "请先将 `自冻 FreezeYou` 更新至最新版本后再重试 → ",
   "disableNoRoot_revokeFailed_adbNote": "注意：`adb shell dpm remove-active-admin` 无法用于正式版 `自冻 FreezeYou`，因为 Android 仅允许对 `testOnly` 调试应用执行该命令。请始终在 `自冻 FreezeYou` 内部（`更多设置` → `危险区`）解除权限。",
-  "disableNoRoot_revokeFailed_lastResort": "如果在未 ROOT 的设备上，即使覆盖安装或更新后仍无法打开 `自冻 FreezeYou`，恢复出厂设置是清除设备所有者权限的最后手段。",
+  "disableNoRoot_revokeFailed_lastResort": "如果在未 ROOT 的设备上，即使覆盖安装或更新后仍无法打开 `自冻 FreezeYou`，恢复出厂设置是清除设备所有者权限的最后手段。 **注意：** 恢复出厂设置会清除整台设备上的本地数据，包括个人资料和工作资料中的数据。请先备份需要保留的数据，并确认能够恢复。",
   "disableNoRoot_forgotUnfreeze_title": "解除前忘记解冻已冻结的应用",
   "disableNoRoot_forgotUnfreeze_text": "如果解除免ROOT后仍有应用处于隐藏状态，请重新启用免ROOT模式，并在 `自冻 FreezeYou` 中将它们解冻 → ",
   "disableNoRoot_seeGuide": "详细步骤请参见 → "
